@@ -5,156 +5,172 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ServilegCorp — Servicios Legales Corporativos</title>
 <meta name="description" content="Bufete full-service especializado en derecho corporativo e internacional. Full-service law firm specialized in corporate and international matters.">
+<meta property="og:title" content="ServilegCorp — Servicios Legales Corporativos">
+<meta property="og:description" content="Derecho corporativo con precisión internacional.">
+<meta property="og:image" content="https://servilegco.com/img/hero.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    /* Committed deep pine-green identity — not navy, not gold */
-    --pine:#16302a;          /* oklch ~0.28 0.04 165 */
-    --pine-deep:#0f231e;
-    --pine-soft:#20463c;
-    --ink:#141a18;           /* near-black, faint green */
-    --paper:#eef0ec;         /* cool off-white, chroma≈0 toward green — not cream */
-    --paper-2:#e6e9e3;
-    --line:#d3d8cf;
-    --line-dk:rgba(238,240,236,.16);
-    --clay:#c06a44;          /* single warm accent, used ≤10% */
-    --cream-ink:#f2f1e9;     /* text on pine */
-    --muted:#5a6560;
-    --muted-pine:#9db3aa;
-    --serif:'Fraunces',Georgia,serif;
-    --sans:'Inter',system-ui,sans-serif;
+    --bg:#0c0c0d;
+    --bg-2:#131315;
+    --bg-3:#1a1a1d;
+    --ink:#f3f1ea;
+    --ink-2:#c9c6bd;
+    --muted:#8f8c84;
+    --line:rgba(243,241,234,.14);
+    --line-2:rgba(243,241,234,.08);
+    --serif:'Newsreader',Georgia,serif;
+    --sans:'Hanken Grotesk',system-ui,sans-serif;
     --z-nav:100;
   }
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
-  body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-  h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.06;letter-spacing:-.02em;text-wrap:balance}
+  body{font-family:var(--sans);color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
   p{text-wrap:pretty}
   a{color:inherit;text-decoration:none}
-  ::selection{background:var(--clay);color:var(--cream-ink)}
-  .wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+  img{display:block;max-width:100%}
+  ::selection{background:var(--ink);color:var(--bg)}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 40px}
 
   /* NAV */
-  header{position:fixed;inset:0 0 auto;z-index:var(--z-nav);transition:background .4s ease,border-color .4s ease}
-  header.solid{background:rgba(15,35,30,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line-dk)}
-  nav{display:flex;align-items:center;justify-content:space-between;height:76px}
-  .brand{display:flex;align-items:baseline;gap:2px;color:var(--cream-ink);font-family:var(--serif);font-size:1.4rem;font-weight:500;letter-spacing:-.01em}
-  .brand i{font-style:normal;color:var(--clay)}
-  .navlinks{display:flex;align-items:center;gap:34px}
-  .navlinks a{color:var(--muted-pine);font-size:.82rem;font-weight:500;letter-spacing:.02em;transition:color .25s;position:relative}
-  .navlinks a:hover{color:var(--cream-ink)}
-  .lang{display:flex;gap:2px;font-size:.72rem;font-weight:600;letter-spacing:.06em;color:var(--muted-pine)}
-  .lang button{background:none;border:0;color:inherit;cursor:pointer;font-family:var(--sans);font-weight:600;padding:2px 3px;transition:color .2s}
-  .lang button.on{color:var(--clay)}
-  .lang span{opacity:.4}
-  .navtoggle{display:none;background:none;border:0;color:var(--cream-ink);cursor:pointer;font-size:1.4rem}
+  header{position:fixed;inset:0 0 auto;z-index:var(--z-nav);transition:background .5s ease,border-color .5s ease,backdrop-filter .5s ease;border-bottom:1px solid transparent}
+  header.solid{background:rgba(12,12,13,.72);backdrop-filter:blur(14px) saturate(140%);border-bottom-color:var(--line-2)}
+  nav{display:flex;align-items:center;justify-content:space-between;height:82px}
+  .brand{font-family:var(--serif);font-size:1.5rem;font-weight:400;letter-spacing:-.01em;color:var(--ink)}
+  .brand i{font-style:italic;color:var(--ink-2)}
+  .navlinks{display:flex;align-items:center;gap:40px}
+  .navlinks a{color:var(--ink-2);font-size:.85rem;font-weight:500;letter-spacing:.01em;transition:color .25s}
+  .navlinks a:hover{color:var(--ink)}
+  .lang{display:flex;gap:7px;font-size:.76rem;font-weight:600;letter-spacing:.04em;color:var(--muted);align-items:center}
+  .lang button{background:none;border:0;color:inherit;cursor:pointer;font-family:var(--sans);font-weight:600;padding:0;transition:color .2s}
+  .lang button.on{color:var(--ink)}
+  .lang em{font-style:normal;opacity:.35}
+  .navtoggle{display:none;background:none;border:0;color:var(--ink);cursor:pointer;font-size:1.5rem;line-height:1}
 
-  /* HERO — drenched pine */
-  .hero{background:var(--pine);color:var(--cream-ink);position:relative;overflow:hidden;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:120px 0 64px}
-  .hero::before{content:"";position:absolute;top:-30%;right:-10%;width:70vmax;height:70vmax;background:radial-gradient(circle,var(--pine-soft),transparent 62%);opacity:.55;pointer-events:none}
-  .hero-grid{position:absolute;inset:0;background-image:linear-gradient(var(--line-dk) 1px,transparent 1px);background-size:100% 5.2rem;opacity:.6;mask-image:linear-gradient(180deg,transparent,#000 30%,#000 70%,transparent)}
-  .hero .wrap{position:relative}
-  .hero .lede{font-family:var(--sans);font-size:.78rem;letter-spacing:.04em;color:var(--muted-pine);max-width:34ch;margin-bottom:34px;display:flex;align-items:center;gap:12px}
-  .hero .lede::before{content:"";width:34px;height:1px;background:var(--clay);flex:none}
-  .hero h1{font-size:clamp(2.9rem,8vw,6rem);font-weight:400;max-width:15ch;font-optical-sizing:auto}
-  .hero h1 em{font-style:italic;color:var(--clay)}
-  .hero .sub{margin-top:34px;font-size:clamp(1.05rem,1.6vw,1.28rem);color:#cdd8d2;max-width:56ch;line-height:1.55}
-  .hero .cta{display:flex;gap:14px;margin-top:44px;flex-wrap:wrap}
-  .btn{display:inline-flex;align-items:center;gap:9px;padding:15px 28px;border-radius:2px;font-size:.86rem;font-weight:600;letter-spacing:.01em;transition:transform .3s cubic-bezier(.2,.8,.2,1),background .3s,color .3s,border-color .3s}
-  .btn:hover{transform:translateY(-2px)}
-  .btn-solid{background:var(--clay);color:var(--cream-ink)}
-  .btn-solid:hover{background:#cd7853}
-  .btn-line{border:1px solid rgba(242,241,233,.28);color:var(--cream-ink)}
-  .btn-line:hover{border-color:var(--cream-ink)}
-  .btn .arw{transition:transform .3s}
-  .btn:hover .arw{transform:translateX(4px)}
-  .scrollcue{position:absolute;bottom:30px;left:0;right:0;text-align:center;font-size:.68rem;letter-spacing:.28em;color:var(--muted-pine);text-transform:uppercase}
+  /* HERO */
+  .hero{position:relative;min-height:100dvh;display:flex;align-items:flex-end;overflow:hidden}
+  .hero-media{position:absolute;inset:0;z-index:0}
+  .hero-media img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:kenburns 18s ease-out forwards}
+  .hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,12,13,.55) 0%,rgba(12,12,13,.15) 32%,rgba(12,12,13,.5) 72%,rgba(12,12,13,.96) 100%)}
+  @keyframes kenburns{to{transform:scale(1)}}
+  .hero .wrap{position:relative;z-index:1;padding-bottom:9vh;width:100%}
+  .hero h1{font-size:clamp(3rem,8.5vw,6rem);font-weight:300;max-width:16ch;letter-spacing:-.025em}
+  .hero h1 em{font-style:italic}
+  .hero .sub{margin-top:30px;font-size:clamp(1.08rem,1.5vw,1.32rem);color:var(--ink-2);max-width:54ch;font-weight:400;line-height:1.55}
+  .hero .cta{margin-top:40px}
 
-  /* SECTION scaffolding */
-  section{padding:110px 0}
-  .lead-h{font-size:clamp(1.9rem,4vw,3.1rem);font-weight:400;color:var(--pine);max-width:16ch}
-  .lead-h em{font-style:italic;color:var(--clay)}
+  .btn{display:inline-flex;align-items:center;gap:11px;padding:16px 30px;border-radius:2px;font-size:.86rem;font-weight:600;letter-spacing:.02em;transition:transform .35s cubic-bezier(.2,.8,.2,1),background .3s,color .3s,border-color .3s}
+  .btn-solid{background:var(--ink);color:var(--bg)}
+  .btn-solid:hover{transform:translateY(-2px)}
+  .btn-line{border:1px solid var(--line);color:var(--ink)}
+  .btn-line:hover{border-color:var(--ink);transform:translateY(-2px)}
+  .btn .arw{transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+  .btn:hover .arw{transform:translateX(5px)}
 
-  /* PRACTICE — editorial numbered index */
-  .practice-intro{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-bottom:16px}
-  .practice-intro p{color:var(--muted);max-width:48ch;font-size:1.02rem;justify-self:end}
-  .index{border-top:1px solid var(--line);margin-top:44px}
-  .row{display:grid;grid-template-columns:5rem 1fr auto;gap:28px;align-items:baseline;padding:34px 8px;border-bottom:1px solid var(--line);position:relative;transition:padding-left .4s cubic-bezier(.2,.8,.2,1)}
-  .row .num{font-family:var(--serif);font-size:1.05rem;color:var(--clay);font-weight:500;font-variant-numeric:tabular-nums}
-  .row h3{font-size:clamp(1.5rem,2.6vw,2.15rem);font-weight:400;color:var(--pine);transition:color .3s}
-  .row .desc{max-width:42ch;color:var(--muted);font-size:.96rem;line-height:1.55}
-  .row::after{content:"";position:absolute;left:0;bottom:-1px;height:1px;width:0;background:var(--pine);transition:width .5s cubic-bezier(.2,.8,.2,1)}
-  .row:hover{padding-left:22px}
+  section{padding:130px 0}
+  .lead-h{font-size:clamp(2rem,4.4vw,3.4rem);font-weight:400;letter-spacing:-.02em}
+  .lead-h em{font-style:italic;color:var(--ink-2)}
+
+  /* STATEMENT band */
+  .statement{border-top:1px solid var(--line-2)}
+  .statement p{font-family:var(--serif);font-size:clamp(1.7rem,3.6vw,3rem);font-weight:300;line-height:1.24;max-width:20ch;letter-spacing:-.02em}
+  .statement p em{font-style:italic;color:var(--ink-2)}
+  .statement .foot{margin-top:44px;display:flex;gap:56px;flex-wrap:wrap;max-width:760px}
+  .statement .foot div{flex:1;min-width:200px}
+  .statement .foot h3{font-family:var(--sans);font-size:.98rem;font-weight:600;color:var(--ink);margin-bottom:8px}
+  .statement .foot p{font-family:var(--sans);font-size:.95rem;font-weight:400;color:var(--muted);line-height:1.6;max-width:none}
+
+  /* PRACTICE index */
+  .practice{background:var(--bg-2)}
+  .practice .top{max-width:38ch;margin-bottom:20px}
+  .practice .top p{color:var(--muted);margin-top:18px;font-size:1.05rem}
+  .index{border-top:1px solid var(--line-2)}
+  .row{display:grid;grid-template-columns:4.5rem 1fr 1.1fr;gap:32px;align-items:baseline;padding:38px 6px;border-bottom:1px solid var(--line-2);position:relative;transition:padding-left .45s cubic-bezier(.2,.8,.2,1)}
+  .row .num{font-family:var(--serif);font-size:1rem;color:var(--muted);font-variant-numeric:tabular-nums;font-style:italic}
+  .row h3{font-size:clamp(1.5rem,2.7vw,2.25rem);font-weight:400;letter-spacing:-.015em;transition:opacity .3s}
+  .row .desc{color:var(--muted);font-size:.98rem;line-height:1.6;max-width:44ch}
+  .row::after{content:"";position:absolute;left:0;bottom:-1px;height:1px;width:0;background:var(--ink);transition:width .55s cubic-bezier(.2,.8,.2,1)}
+  .row:hover{padding-left:20px}
   .row:hover::after{width:100%}
-  .row:hover h3{color:var(--ink)}
-  @media(min-width:861px){.row .desc{grid-column:2}}
 
-  /* FIRM — asymmetric, big serif statement */
-  .firm{background:var(--pine);color:var(--cream-ink)}
-  .firm .wrap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
-  .firm .statement{font-family:var(--serif);font-size:clamp(1.8rem,3.4vw,2.9rem);font-weight:400;line-height:1.18;font-style:italic}
-  .firm .statement b{font-style:normal;font-weight:400;color:var(--clay)}
-  .firm .body{color:#c3d0ca}
-  .firm .body p{margin-bottom:18px;line-height:1.7;font-size:1.02rem}
-  .firm .pillars{margin-top:34px;display:grid;gap:0}
-  .firm .pillars div{padding:20px 0;border-top:1px solid var(--line-dk);display:flex;gap:18px;align-items:baseline}
-  .firm .pillars div:last-child{border-bottom:1px solid var(--line-dk)}
-  .firm .pillars .k{font-family:var(--serif);color:var(--clay);font-size:1.1rem;flex:none;width:2ch}
-  .firm .pillars .t b{color:var(--cream-ink);font-weight:600;font-size:.96rem}
-  .firm .pillars .t span{display:block;color:var(--muted-pine);font-size:.9rem;margin-top:2px}
+  /* MEDIA quote band */
+  .band{position:relative;min-height:78vh;display:flex;align-items:center;overflow:hidden;padding:0}
+  .band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+  .band::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,12,13,.9) 0%,rgba(12,12,13,.62) 48%,rgba(12,12,13,.35) 100%);z-index:1}
+  .band .wrap{position:relative;z-index:2}
+  .band blockquote{font-family:var(--serif);font-size:clamp(1.9rem,4vw,3.2rem);font-weight:300;line-height:1.22;max-width:20ch;letter-spacing:-.02em}
+  .band blockquote em{font-style:italic;color:#fff}
+  .band cite{display:block;margin-top:28px;font-family:var(--sans);font-style:normal;font-size:.9rem;color:var(--ink-2);letter-spacing:.02em}
+
+  /* APPROACH split */
+  .approach .grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
+  .approach .statement-h{font-size:clamp(1.9rem,3.6vw,2.9rem);font-weight:400;letter-spacing:-.02em;max-width:15ch}
+  .approach .statement-h em{font-style:italic;color:var(--ink-2)}
+  .approach .body>p{color:var(--ink-2);font-size:1.05rem;line-height:1.7}
+  .pillars{margin-top:8px;display:grid}
+  .pillars .item{padding:26px 0;border-top:1px solid var(--line-2);display:grid;grid-template-columns:2.4rem 1fr;gap:16px;align-items:baseline}
+  .pillars .item:last-child{border-bottom:1px solid var(--line-2)}
+  .pillars .k{font-family:var(--serif);font-style:italic;color:var(--muted);font-size:1.05rem}
+  .pillars b{font-weight:600;font-size:1rem;color:var(--ink)}
+  .pillars span{display:block;color:var(--muted);font-size:.95rem;margin-top:4px;line-height:1.6}
 
   /* CONTACT */
-  .contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
-  .contact h2{font-size:clamp(2rem,4vw,3rem);font-weight:400;color:var(--pine);max-width:12ch}
-  .contact h2 em{font-style:italic;color:var(--clay)}
-  .contact .note{margin-top:22px;color:var(--muted);max-width:40ch}
-  .cinfo{margin-top:40px;display:grid;gap:22px}
-  .cinfo .k{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--clay);font-weight:600;margin-bottom:5px}
-  .cinfo a,.cinfo p{color:var(--ink);font-size:1.05rem}
-  .cinfo a{border-bottom:1px solid var(--line);transition:border-color .3s}
-  .cinfo a:hover{border-color:var(--pine)}
-  form{display:grid;gap:20px}
-  .fld{position:relative}
-  .fld label{font-size:.74rem;font-weight:600;letter-spacing:.04em;color:var(--muted);text-transform:uppercase;display:block;margin-bottom:9px}
+  .contact{background:var(--bg-2)}
+  .contact .grid{display:grid;grid-template-columns:1fr 1fr;gap:88px;align-items:start}
+  .contact h2{font-size:clamp(2.2rem,4.4vw,3.4rem);font-weight:400;letter-spacing:-.02em;max-width:12ch}
+  .contact h2 em{font-style:italic;color:var(--ink-2)}
+  .contact .note{margin-top:22px;color:var(--muted);max-width:42ch}
+  .cinfo{margin-top:44px;display:grid;gap:26px}
+  .cinfo .k{font-size:.98rem;font-weight:600;color:var(--ink);margin-bottom:5px}
+  .cinfo a,.cinfo p{color:var(--ink-2);font-size:1.02rem}
+  .cinfo a{border-bottom:1px solid var(--line);padding-bottom:1px;transition:border-color .3s,color .3s}
+  .cinfo a:hover{border-color:var(--ink);color:var(--ink)}
+  form{display:grid;gap:24px}
+  .fld label{font-size:.78rem;font-weight:600;letter-spacing:.03em;color:var(--muted);display:block;margin-bottom:10px}
   input,textarea{width:100%;padding:14px 0;border:0;border-bottom:1px solid var(--line);background:transparent;font-family:var(--sans);font-size:1rem;color:var(--ink);transition:border-color .3s}
-  input:focus,textarea:focus{outline:none;border-color:var(--pine)}
-  textarea{resize:vertical;min-height:90px}
+  input::placeholder,textarea::placeholder{color:var(--muted)}
+  input:focus,textarea:focus{outline:none;border-color:var(--ink)}
+  textarea{resize:vertical;min-height:88px}
   form .btn-solid{justify-self:start;margin-top:6px;cursor:pointer;border:0;font-family:var(--sans)}
 
   /* FOOTER */
-  footer{background:var(--pine-deep);color:var(--muted-pine);padding:64px 0 40px}
-  footer .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap}
-  footer .brand{font-size:1.6rem}
-  footer .tag{font-size:.92rem;margin-top:8px;max-width:34ch}
-  footer small{font-size:.78rem;color:#5f766d;text-align:right}
+  footer{border-top:1px solid var(--line-2);padding:64px 0 46px}
+  footer .grid{display:flex;justify-content:space-between;align-items:flex-end;gap:34px;flex-wrap:wrap}
+  footer .brand{font-size:1.7rem}
+  footer .tag{color:var(--muted);font-size:.95rem;margin-top:10px;max-width:34ch}
+  footer small{color:var(--muted);font-size:.82rem;text-align:right;line-height:1.7}
 
-  /* reveal — visible by default; only hidden when JS confirms it can reveal */
-  .js .rise{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
+  /* reveal */
+  .js .rise{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
   .rise.in{opacity:1;transform:none}
 
-  @media(prefers-reduced-motion:reduce){
+  @media (prefers-reduced-motion:reduce){
     *{scroll-behavior:auto}
-    .rise{opacity:1;transform:none;transition:none}
+    .js .rise{opacity:1;transform:none;transition:none}
+    .hero-media img{animation:none;transform:scale(1)}
     .btn:hover,.row:hover{transform:none}
   }
-  @media(max-width:860px){
-    .wrap{padding:0 22px}
+  @media(max-width:900px){
+    .wrap{padding:0 24px}
     .navlinks a{display:none}
     .navtoggle{display:block}
-    .navlinks.open{position:fixed;inset:76px 0 auto;background:var(--pine-deep);flex-direction:column;align-items:flex-start;padding:24px 22px;gap:20px;border-bottom:1px solid var(--line-dk)}
-    .navlinks.open a{display:block;font-size:1.1rem;color:var(--cream-ink)}
-    .practice-intro,.firm .wrap,.contact .wrap{grid-template-columns:1fr;gap:28px}
-    .practice-intro p{justify-self:start}
-    .row{grid-template-columns:2.6rem 1fr;gap:14px}
-    .row .desc{grid-column:1 / -1;margin-top:6px}
-    section{padding:74px 0}
+    .navlinks.open{position:fixed;inset:82px 0 auto;background:var(--bg);flex-direction:column;align-items:flex-start;padding:26px 24px;gap:22px;border-bottom:1px solid var(--line-2)}
+    .navlinks.open a{display:block;font-family:var(--serif);font-size:1.5rem;color:var(--ink)}
+    section{padding:88px 0}
+    .row{grid-template-columns:2.4rem 1fr;gap:14px}
+    .row .desc{grid-column:1 / -1;margin-top:8px}
+    .approach .grid,.contact .grid{grid-template-columns:1fr;gap:40px}
+    .statement .foot{gap:28px}
+    .band{min-height:64vh}
   }
 </style>
 </head>
 <body>
 <script>document.documentElement.classList.add('js')</script>
+
 <header id="hdr">
   <div class="wrap">
     <nav>
@@ -164,7 +180,7 @@
         <a href="#firm" data-es="Firma" data-en="Firm">Firma</a>
         <a href="#contact" data-es="Contacto" data-en="Contact">Contacto</a>
         <div class="lang">
-          <button id="btn-es" class="on" onclick="setLang('es')">ES</button><span>/</span><button id="btn-en" onclick="setLang('en')">EN</button>
+          <button id="btn-es" class="on" onclick="setLang('es')">ES</button><em>/</em><button id="btn-en" onclick="setLang('en')">EN</button>
         </div>
       </div>
       <button class="navtoggle" aria-label="menu" onclick="document.getElementById('menu').classList.toggle('open')">≡</button>
@@ -175,27 +191,43 @@
 <main id="top">
   <!-- HERO -->
   <section class="hero">
-    <div class="hero-grid"></div>
+    <div class="hero-media"><img src="img/hero.jpg" alt="" fetchpriority="high"></div>
     <div class="wrap">
-      <p class="lede" data-es="Bufete de servicios legales corporativos e internacionales" data-en="Corporate & international legal services firm">Bufete de servicios legales corporativos e internacionales</p>
-      <h1 data-es="Derecho corporativo con <em>precisión</em> internacional."
-          data-en="Corporate law with <em>international</em> precision.">Derecho corporativo con <em>precisión</em> internacional.</h1>
-      <p class="sub" data-es="Un solo despacho, full-service, para constituir, estructurar, negociar y proteger su empresa — dentro y fuera de fronteras."
-         data-en="A single full-service firm to incorporate, structure, negotiate and protect your business — at home and across borders.">Un solo despacho, full-service, para constituir, estructurar, negociar y proteger su empresa — dentro y fuera de fronteras.</p>
+      <h1 data-es="Derecho corporativo con <em>precisión</em> internacional." data-en="Corporate law with <em>international</em> precision.">Derecho corporativo con <em>precisión</em> internacional.</h1>
+      <p class="sub" data-es="Un solo despacho full-service para constituir, estructurar, negociar y proteger su empresa dentro y fuera de fronteras." data-en="A single full-service firm to incorporate, structure, negotiate and protect your business at home and across borders.">Un solo despacho full-service para constituir, estructurar, negociar y proteger su empresa dentro y fuera de fronteras.</p>
       <div class="cta">
         <a href="#contact" class="btn btn-solid" data-es="Solicitar consulta <span class='arw'>→</span>" data-en="Request a consultation <span class='arw'>→</span>">Solicitar consulta <span class="arw">→</span></a>
-        <a href="#practice" class="btn btn-line" data-es="Áreas de práctica" data-en="Practice areas">Áreas de práctica</a>
       </div>
     </div>
-    <div class="scrollcue" data-es="Desplácese" data-en="Scroll">Desplácese</div>
   </section>
 
-  <!-- PRACTICE INDEX -->
-  <section id="practice">
+  <!-- STATEMENT -->
+  <section class="statement">
     <div class="wrap">
-      <div class="practice-intro">
+      <p class="rise" data-es="Rigor técnico. Visión de negocio. Un mismo <em>estándar</em> en cada jurisdicción." data-en="Technical rigor. Business insight. One <em>standard</em> across every jurisdiction.">Rigor técnico. Visión de negocio. Un mismo <em>estándar</em> en cada jurisdicción.</p>
+      <div class="foot">
+        <div class="rise">
+          <h3 data-es="Enfoque full-service" data-en="Full-service approach">Enfoque full-service</h3>
+          <p data-es="Todas sus necesidades legales bajo un mismo techo, con atención directa de socios." data-en="All your legal needs under one roof, with direct partner attention.">Todas sus necesidades legales bajo un mismo techo, con atención directa de socios.</p>
+        </div>
+        <div class="rise">
+          <h3 data-es="Alcance internacional" data-en="International reach">Alcance internacional</h3>
+          <p data-es="Red de aliados para operar y estructurar en múltiples jurisdicciones." data-en="A network of allies to operate and structure across multiple jurisdictions.">Red de aliados para operar y estructurar en múltiples jurisdicciones.</p>
+        </div>
+        <div class="rise">
+          <h3 data-es="Reserva absoluta" data-en="Absolute confidentiality">Reserva absoluta</h3>
+          <p data-es="Toda consulta se trata bajo estricta reserva profesional." data-en="Every matter is handled under strict professional confidentiality.">Toda consulta se trata bajo estricta reserva profesional.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRACTICE -->
+  <section id="practice" class="practice">
+    <div class="wrap">
+      <div class="top">
         <h2 class="lead-h rise" data-es="Cobertura legal <em>integral</em>." data-en="<em>Full</em> legal coverage.">Cobertura legal <em>integral</em>.</h2>
-        <p class="rise" data-es="Desde la constitución de una sociedad hasta operaciones transfronterizas complejas — todo bajo un mismo techo, con atención directa de socios." data-en="From incorporating a company to complex cross-border deals — all under one roof, with direct partner attention.">Desde la constitución de una sociedad hasta operaciones transfronterizas complejas — todo bajo un mismo techo, con atención directa de socios.</p>
+        <p class="rise" data-es="Desde la constitución de una sociedad hasta operaciones transfronterizas complejas." data-en="From incorporating a company to complex cross-border transactions.">Desde la constitución de una sociedad hasta operaciones transfronterizas complejas.</p>
       </div>
       <div class="index">
         <div class="row rise"><span class="num">01</span><h3 data-es="Derecho Corporativo" data-en="Corporate Law">Derecho Corporativo</h3><p class="desc" data-es="Constitución de sociedades, gobierno corporativo, reestructuraciones y cumplimiento societario." data-en="Company formation, corporate governance, restructurings and corporate compliance.">Constitución de sociedades, gobierno corporativo, reestructuraciones y cumplimiento societario.</p></div>
@@ -203,23 +235,32 @@
         <div class="row rise"><span class="num">03</span><h3 data-es="M&amp;A y Transacciones" data-en="M&amp;A &amp; Transactions">M&amp;A y Transacciones</h3><p class="desc" data-es="Fusiones, adquisiciones, due diligence y negociación de contratos complejos." data-en="Mergers, acquisitions, due diligence and complex contract negotiation.">Fusiones, adquisiciones, due diligence y negociación de contratos complejos.</p></div>
         <div class="row rise"><span class="num">04</span><h3 data-es="Contratos Comerciales" data-en="Commercial Contracts">Contratos Comerciales</h3><p class="desc" data-es="Redacción, revisión y negociación de acuerdos y alianzas estratégicas." data-en="Drafting, review and negotiation of agreements and strategic alliances.">Redacción, revisión y negociación de acuerdos y alianzas estratégicas.</p></div>
         <div class="row rise"><span class="num">05</span><h3 data-es="Cumplimiento y Riesgo" data-en="Compliance &amp; Risk">Cumplimiento y Riesgo</h3><p class="desc" data-es="Programas de compliance, riesgo regulatorio y protección de datos." data-en="Compliance programs, regulatory risk and data protection.">Programas de compliance, riesgo regulatorio y protección de datos.</p></div>
-        <div class="row rise"><span class="num">06</span><h3 data-es="Resolución de Disputas" data-en="Dispute Resolution">Resolución de Disputas</h3><p class="desc" data-es="Arbitraje comercial, mediación y litigio corporativo e internacional." data-en="Commercial arbitration, mediation and corporate & international litigation.">Arbitraje comercial, mediación y litigio corporativo e internacional.</p></div>
+        <div class="row rise"><span class="num">06</span><h3 data-es="Resolución de Disputas" data-en="Dispute Resolution">Resolución de Disputas</h3><p class="desc" data-es="Arbitraje comercial, mediación y litigio corporativo e internacional." data-en="Commercial arbitration, mediation and corporate and international litigation.">Arbitraje comercial, mediación y litigio corporativo e internacional.</p></div>
       </div>
     </div>
   </section>
 
-  <!-- FIRM -->
-  <section id="firm" class="firm">
+  <!-- MEDIA QUOTE -->
+  <section class="band">
+    <img src="img/boardroom.jpg" alt="">
     <div class="wrap">
-      <div>
-        <p class="statement rise" data-es="El derecho corporativo bien ejecutado no es un costo. Es una <b>ventaja competitiva.</b>" data-en="Corporate law done right is not a cost. It is a <b>competitive advantage.</b>">El derecho corporativo bien ejecutado no es un costo. Es una <b>ventaja competitiva.</b></p>
-      </div>
-      <div class="body rise">
-        <p data-es="En ServilegCorp combinamos rigor técnico con visión de negocio. Entendemos su industria tan bien como entendemos la ley, y traducimos esa comprensión en decisiones que protegen y multiplican su valor." data-en="At ServilegCorp we combine technical rigor with business insight. We understand your industry as well as we understand the law, and turn that into decisions that protect and multiply your value.">En ServilegCorp combinamos rigor técnico con visión de negocio. Entendemos su industria tan bien como entendemos la ley, y traducimos esa comprensión en decisiones que protegen y multiplican su valor.</p>
-        <div class="pillars">
-          <div><span class="k">→</span><span class="t"><b data-es="Enfoque full-service" data-en="Full-service approach">Enfoque full-service</b><span data-es="Todas sus necesidades legales bajo un mismo techo." data-en="All your legal needs under one roof.">Todas sus necesidades legales bajo un mismo techo.</span></span></div>
-          <div><span class="k">→</span><span class="t"><b data-es="Alcance internacional" data-en="International reach">Alcance internacional</b><span data-es="Red de aliados en múltiples jurisdicciones." data-en="A network of allies across multiple jurisdictions.">Red de aliados en múltiples jurisdicciones.</span></span></div>
-          <div><span class="k">→</span><span class="t"><b data-es="Atención directa" data-en="Direct attention">Atención directa</b><span data-es="Trato con socios, no intermediarios." data-en="You deal with partners, not intermediaries.">Trato con socios, no intermediarios.</span></span></div>
+      <blockquote data-es="El derecho corporativo bien ejecutado no es un costo. Es una <em>ventaja competitiva.</em>" data-en="Corporate law done right is not a cost. It is a <em>competitive advantage.</em>">El derecho corporativo bien ejecutado no es un costo. Es una <em>ventaja competitiva.</em></blockquote>
+      <cite data-es="La convicción con la que trabajamos cada mandato." data-en="The conviction behind every matter we take on.">La convicción con la que trabajamos cada mandato.</cite>
+    </div>
+  </section>
+
+  <!-- APPROACH -->
+  <section id="firm" class="approach">
+    <div class="wrap">
+      <div class="grid">
+        <h2 class="statement-h rise" data-es="Entendemos su industria tan bien como entendemos la <em>ley</em>." data-en="We understand your industry as well as we understand the <em>law</em>.">Entendemos su industria tan bien como entendemos la <em>ley</em>.</h2>
+        <div class="body rise">
+          <p data-es="En ServilegCorp traducimos esa comprensión en decisiones que protegen y multiplican el valor de su empresa. Acompañamos a grupos corporativos en cada etapa, con un enfoque práctico, discreto y orientado a resultados." data-en="At ServilegCorp we turn that understanding into decisions that protect and multiply your company's value. We accompany corporate groups at every stage, with a practical, discreet and results-driven approach.">En ServilegCorp traducimos esa comprensión en decisiones que protegen y multiplican el valor de su empresa. Acompañamos a grupos corporativos en cada etapa, con un enfoque práctico, discreto y orientado a resultados.</p>
+          <div class="pillars">
+            <div class="item"><span class="k">i</span><span><b data-es="Atención directa de socios" data-en="Direct partner attention">Atención directa de socios</b><span data-es="Trabaja con quien decide, no con intermediarios." data-en="You work with the decision-makers, not intermediaries.">Trabaja con quien decide, no con intermediarios.</span></span></div>
+            <div class="item"><span class="k">ii</span><span><b data-es="Criterio de negocio" data-en="Business judgment">Criterio de negocio</b><span data-es="Asesoría legal medida por su impacto comercial real." data-en="Legal counsel measured by its real commercial impact.">Asesoría legal medida por su impacto comercial real.</span></span></div>
+            <div class="item"><span class="k">iii</span><span><b data-es="Respuesta transfronteriza" data-en="Cross-border response">Respuesta transfronteriza</b><span data-es="Una sola coordinación para operaciones en varias jurisdicciones." data-en="A single point of coordination for multi-jurisdiction deals.">Una sola coordinación para operaciones en varias jurisdicciones.</span></span></div>
+          </div>
         </div>
       </div>
     </div>
@@ -228,33 +269,36 @@
   <!-- CONTACT -->
   <section id="contact" class="contact">
     <div class="wrap">
-      <div class="rise">
-        <h2 data-es="Hablemos de su <em>próximo paso.</em>" data-en="Let's talk about your <em>next step.</em>">Hablemos de su <em>próximo paso.</em></h2>
-        <p class="note" data-es="Toda consulta se trata bajo estricta reserva profesional." data-en="Every inquiry is handled under strict professional confidentiality.">Toda consulta se trata bajo estricta reserva profesional.</p>
-        <div class="cinfo">
-          <div><div class="k" data-es="Correo" data-en="Email">Correo</div><a href="mailto:contacto@servilegco.com">contacto@servilegco.com</a></div>
-          <div><div class="k" data-es="Sitio" data-en="Website">Sitio</div><a href="https://servilegco.com">servilegco.com</a></div>
-          <div><div class="k" data-es="Horario" data-en="Hours">Horario</div><p data-es="Lunes a viernes · 9:00 – 18:00" data-en="Monday to Friday · 9:00 – 18:00">Lunes a viernes · 9:00 – 18:00</p></div>
+      <div class="grid">
+        <div class="rise">
+          <h2 data-es="Hablemos de su <em>próximo paso.</em>" data-en="Let's talk about your <em>next step.</em>">Hablemos de su <em>próximo paso.</em></h2>
+          <p class="note" data-es="Cuéntenos su necesidad. Le respondemos con discreción y criterio." data-en="Tell us what you need. We respond with discretion and judgment.">Cuéntenos su necesidad. Le respondemos con discreción y criterio.</p>
+          <div class="cinfo">
+            <div><div class="k" data-es="Correo" data-en="Email">Correo</div><a href="mailto:contacto@servilegco.com">contacto@servilegco.com</a></div>
+            <div><div class="k" data-es="Horario" data-en="Hours">Horario</div><p data-es="Lunes a viernes, 9:00 a 18:00" data-en="Monday to Friday, 9:00 to 18:00">Lunes a viernes, 9:00 a 18:00</p></div>
+          </div>
         </div>
+        <form class="rise" action="https://formsubmit.co/contacto@servilegco.com" method="POST">
+          <div class="fld"><label data-es="Nombre" data-en="Name">Nombre</label><input type="text" name="name" required></div>
+          <div class="fld"><label data-es="Correo electrónico" data-en="Email">Correo electrónico</label><input type="email" name="email" required></div>
+          <div class="fld"><label data-es="Empresa" data-en="Company">Empresa</label><input type="text" name="company"></div>
+          <div class="fld"><label data-es="Mensaje" data-en="Message">Mensaje</label><textarea name="message" rows="3" required></textarea></div>
+          <button type="submit" class="btn btn-solid" data-es="Enviar consulta <span class='arw'>→</span>" data-en="Send inquiry <span class='arw'>→</span>">Enviar consulta <span class="arw">→</span></button>
+        </form>
       </div>
-      <form class="rise" action="https://formsubmit.co/contacto@servilegco.com" method="POST">
-        <div class="fld"><label data-es="Nombre" data-en="Name">Nombre</label><input type="text" name="name" required></div>
-        <div class="fld"><label data-es="Correo electrónico" data-en="Email">Correo electrónico</label><input type="email" name="email" required></div>
-        <div class="fld"><label data-es="Empresa" data-en="Company">Empresa</label><input type="text" name="company"></div>
-        <div class="fld"><label data-es="Mensaje" data-en="Message">Mensaje</label><textarea name="message" rows="3" required></textarea></div>
-        <button type="submit" class="btn btn-solid" data-es="Enviar consulta <span class='arw'>→</span>" data-en="Send inquiry <span class='arw'>→</span>">Enviar consulta <span class="arw">→</span></button>
-      </form>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <div>
-      <div class="brand">Servileg<i style="font-style:normal;color:var(--clay)">Corp</i></div>
-      <p class="tag" data-es="Servicios Legales Corporativos e Internacionales" data-en="Corporate & International Legal Services">Servicios Legales Corporativos e Internacionales</p>
+    <div class="grid">
+      <div>
+        <div class="brand">Servileg<i style="font-style:italic;color:var(--ink-2)">Corp</i></div>
+        <p class="tag" data-es="Servicios Legales Corporativos e Internacionales" data-en="Corporate and International Legal Services">Servicios Legales Corporativos e Internacionales</p>
+      </div>
+      <small>&copy; <span id="yr"></span> ServilegCorp<br>servilegco.com</small>
     </div>
-    <small>&copy; <span id="yr"></span> ServilegCorp<br>servilegco.com</small>
   </div>
 </footer>
 
@@ -273,20 +317,16 @@
   (function(){var s='es';try{s=localStorage.getItem('lang')||'es'}catch(e){} if(s!=='es')setLang(s);})();
   document.querySelectorAll('#menu a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('menu').classList.remove('open')})});
 
-  // sticky nav bg
   var hdr=document.getElementById('hdr');
   var onScroll=function(){hdr.classList.toggle('solid',window.scrollY>40)};
   onScroll();window.addEventListener('scroll',onScroll,{passive:true});
 
-  // reveal
   var rises=document.querySelectorAll('.rise');
-  var revealAll=function(){rises.forEach(function(el){el.classList.add('in')})};
   if('IntersectionObserver' in window){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -8% 0px'});
     rises.forEach(function(el){io.observe(el)});
-    // safety: never leave content hidden (headless renders, blocked observers, etc.)
-    setTimeout(revealAll,1600);
-  }else{revealAll()}
+    setTimeout(function(){rises.forEach(function(el){el.classList.add('in')})},1800);
+  }else{rises.forEach(function(el){el.classList.add('in')})}
 </script>
 </body>
 </html>
